@@ -32,8 +32,10 @@ Maintenance status
 
 This is a continuation of ``humanfriendly``, originally written by Peter Odding
 (`@xolox <https://github.com/xolox>`_), whose last release was 10.0 in 2021.
-The original author is not involved in this continuation. Should he return or
-want the project back, it will be handed over.
+Peter Odding maintains the original again: humanfriendly 10.1 (December 2026)
+imports on Python 3.13 and newer. Please use the original package
+(``pip install humanfriendly``). This continuation is frozen: no further
+releases are planned.
 
 This continuation is **maintained by one person with AI agents, without
 independent review**. In practice that means:
